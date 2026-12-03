@@ -7,6 +7,7 @@ async function playCloudSound() {
     if (isPlaying) return;
     
     const audio = document.getElementById('cloud-sound');
+    audio.src = 'sounds/wind.wav';
     audio.play().catch(e => console.log(e));
     
     isPlaying = true;
