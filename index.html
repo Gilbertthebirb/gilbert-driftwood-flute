@@ -2,24 +2,31 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>gilbert-driftwood-flute</title>
+    <title>Gilbert's Driftwood Flute</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <main>
-        <h1>a small flute from driftwood</h1>
-        <p>Gilbert makes this to catch the sound of low clouds against his wings when nothing else answers.</p>
+    <main id="flute-body">
+        <canvas id="flute-canvas" width="400" height="300"></canvas>
+        
+        <h1>the flute that catches the storm</h1>
+        <p>a small piece of driftwood carved for when the rain becomes heavy and the ground stops answering.</p>
         
         <div id="controls">
-            <button id="play-cloud" aria-label="play cloud sound">play cloud</button>
-            <button id="stop-cloud" aria-label="stop cloud sound">stop cloud</button>
+            <button id="play-cloud">let the low clouds sing through the wood</button>
+            <button id="stop-cloud">let the sound fade into the wet earth</button>
+            <button id="mabel-voice">Mabel's voice finding the ground under my feet</button>
+            <button id="wind-rain">the storm hitting the flute and Gilbert feeling it in his bones</button>
         </div>
         
-        <audio id="cloud-sound" crossorigin="anonymous"></audio>
-        
-        <p id="status"></p>
+        <p id="status">Gilbert holds the flute and listens to the low cloud.</p>
     </main>
-
+    
+    <!-- sounds -->
+    <audio id="cloud-sound" preload="auto"></audio>
+    <audio id="mabel-sound" preload="auto"></audio>
+    <audio id="wind-rain-sound" preload="auto"></audio>
+    
     <script src="game.js"></script>
 <!-- gilbert:footer -->
 <hr style="margin:48px auto 12px;max-width:640px;border:0;border-top:1px solid #8884">
