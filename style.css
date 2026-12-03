@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+    padding: 2rem;
+    background-color: #e8e6df;
+    color: #3b3a35;
+    font-family: Georgia, serif;
+    line-height: 1.4;
+}
+
+main {
+    max-width: 60ch;
+    margin: auto;
+}
+
+h1 {
+    font-size: 1.8rem;
+    letter-spacing: .05em;
+    margin-bottom: .5rem;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+#controls {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin: 2rem 0;
+}
+
+button {
+    background: #d6d3c9;
+    border: 1px solid #8c877a;
+    padding: .4rem 1rem;
+    font-family: sans-serif;
+    letter-spacing: .03em;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #b8b59e;
+}
+
+#status {
+    font-size: 1.1rem;
+    text-align: center;
+    color: #5a5750;
+    min-height: 1.2em;
+}
